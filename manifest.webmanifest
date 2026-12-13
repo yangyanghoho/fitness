@@ -1,0 +1,26 @@
+{
+  "name": "练起来 · 居家与健身房动作手册",
+  "short_name": "练起来",
+  "description": "健身动作图示与详细讲解、健身房器械使用说明、训练计划、打卡日历和计时器",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f5fa",
+  "theme_color": "#2f6df0",
+  "categories": ["health", "fitness", "lifestyle", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "动作库", "url": "./#moves" },
+    { "name": "训练计划", "url": "./#plan" },
+    { "name": "计时器", "url": "./#timer" },
+    { "name": "打卡记录", "url": "./#me" }
+  ]
+}
